@@ -6,6 +6,19 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 
 ### Scenario 1 - Normal running of a single train with integrity confirmed by external device
 
+### Scenario 2 - Splitting of a composite train with integrity confirmed by external device
+
+### Scenario 3 - Shadow train
+
+### Scenario 4 - Start of Mission / End of Mission
+
+### Scenario 5 - Integrity lost
+
+### Scenario 6 - Connection lost and reconnect within session
+
+### Scenario 7 - Connection lost and reconnect within session with release of VSS
+
+### Scenario 8 - Sweeping, jumping and two trains in a VSS
 
 ### Scenario 9 – Ghost train
 
