@@ -5,8 +5,8 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 ## Operational Scenarios
 
 
-|![](images/train_disconnected.png) | ![](images/train_connected.png) | ![](images/train_front.png) | ![](images/train_rear.png) |
 | ----- | ----- | ----- | ----- |
+|![](images/train_disconnected.png) | ![](images/train_connected.png) | ![](images/train_front.png) | ![](images/train_rear.png) |
 |Disconnected train | Connected train not reporting | Connected train not reporting rear info | Connected train fully reporting | 
 |![](images/train_mute.png) | ![](images/train_disintegrated.png) | ![](images/train_front_pos.png) | ![](images/train_rear_pos.png) | 
 |Train with expired mute timer | Train with expired integrity timer | Actual train front position | Actual train rear position |
