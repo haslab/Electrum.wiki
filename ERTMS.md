@@ -4,8 +4,8 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 
 ## Operational Scenarios
 
-<table>
-<tr><td><img hspace="0" height="40" src="images/train_disconnected.png"></td><td><img hspace="0" height="40" src="images/train_connected.png"></td><td><img hspace="0" height="40" src="images/train_front.png"></td><td><img hspace="0" height="40" src="images/train_rear.png"></td></tr>
+<table cellpadding="10">
+<tr><td><img height="40" src="images/train_disconnected.png"></td><td><img height="40" src="images/train_connected.png"></td><td><img height="40" src="images/train_front.png"></td><td><img height="40" src="images/train_rear.png"></td></tr>
 <tr><td>Disconnected train</td><td>Connected train not reporting</td><td>Connected train not reporting rear info</td><td>Connected train fully reporting</td></tr>
 <tr><td><img height="40" src="images/train_mute.png"></td><td><img height="40" src="images/train_disintegrated.png"></td><td><img height="40" src="images/train_front_pos.png"></td><td><img height="40" src="images/train_rear_pos.png"></td></tr>
 <tr><td>Train with expired mute timer</td><td>Train with expired integrity timer</td><td>Actual train front position</td><td>Actual train rear position</td></tr>
