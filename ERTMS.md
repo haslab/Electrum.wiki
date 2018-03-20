@@ -4,10 +4,18 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 
 ## Operational Scenarios
 
+
+
 ### Scenario 1 - Normal running of a single train with integrity confirmed by external device
 
 ![S1_0](images/s1_0.png)
+
+***
+
 ![S1_1](images/s1_1.png)
+
+***
+
 ![S1_2](images/s1_2.png)
 ![S1_3](images/s1_3.png)
 ![S1_4](images/s1_4.png)
