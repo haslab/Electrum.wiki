@@ -5,6 +5,10 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 ## Operational Scenarios
 
 <table>
+<col width="25%">
+<col width="25%">
+<col width="25%">
+<col width="25%">
 <tr><td><img height="35" src="images/train_disconnected.png"></td><td><img height="35" src="images/train_connected.png"></td><td><img height="35" src="images/train_front.png"></td><td><img height="35" src="images/train_rear.png"></td></tr>
 <tr><td>Disconnected train</td><td>Connected train not reporting</td><td>Connected train not reporting rear info</td><td>Connected train fully reporting</td></tr>
 <tr><td><img height="35" src="images/train_mute.png"></td><td><img height="35" src="images/train_disintegrated.png"></td><td><img height="35" src="images/train_front_pos.png"></td><td><img height="35" src="images/train_rear_pos.png"></td></tr>
