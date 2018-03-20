@@ -7,8 +7,8 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 <table>
 <col width="23%">
 <col width="27%">
-<col width="27%">
 <col width="23%">
+<col width="27%">
 <tr><td align="center"><img height="35" src="images/train_disconnected.png"></td><td align="center"><img height="35" src="images/train_connected.png"></td><td align="center"><img height="35" src="images/train_front.png"></td><td align="center"><img height="35" src="images/train_rear.png"></td></tr>
 <tr><td align="center">Disconnected train</td><td align="center">Connected train not reporting</td><td align="center">Connected train not reporting rear info</td><td align="center">Connected train fully reporting</td></tr>
 <tr><td align="center"><img height="35" src="images/train_mute.png"></td><td align="center"><img height="35" src="images/train_disintegrated.png"></td><td align="center"><img height="35" src="images/train_front_pos.png"></td><td align="center"><img height="35" src="images/train_rear_pos.png"></td></tr>
