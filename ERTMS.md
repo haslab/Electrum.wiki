@@ -5,17 +5,17 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 ## Operational Scenarios
 
 <table>
-<tr><td><img height="600" src="images/train_disconnected.png"></td><td><img height="600" src="images/train_connected.png"></td><td><img height="600" src="images/train_front.png"></td><td><img height="600" src="images/train_rear.png"></td></tr>
+<tr><td><img height="100" src="images/train_disconnected.png"></td><td><img height="100" src="images/train_connected.png"></td><td><img height="100" src="images/train_front.png"></td><td><img height="100" src="images/train_rear.png"></td></tr>
 <tr><td>Disconnected train</td><td>Connected train not reporting</td><td>Connected train not reporting rear info</td><td>Connected train fully reporting</td></tr>
-<tr><td><img height="600" src="images/train_mute.png"></td><td><img height="600" src="images/train_disintegrated.png"></td><td><img height="600" src="images/train_front_pos.png"></td><td><img height="600" src="images/train_rear_pos.png"></td></tr>
+<tr><td><img height="100" src="images/train_mute.png"></td><td><img height="100" src="images/train_disintegrated.png"></td><td><img height="100" src="images/train_front_pos.png"></td><td><img height="100" src="images/train_rear_pos.png"></td></tr>
 <tr><td>Train with expired mute timer</td><td>Train with expired integrity timer</td><td>Actual train front position</td><td>Actual train rear position</td></tr>
-<tr><td><img height="600" src="images/vss_free.png"></td><td><img height="600" src="images/vss_occupied.png"></td><td><img height="600" src="images/vss_ambiguous.png"></td><td><img height="600" src="images/vss_unknown.png"></td></tr>
+<tr><td><img height="100" src="images/vss_free.png"></td><td><img height="100" src="images/vss_occupied.png"></td><td><img height="100" src="images/vss_ambiguous.png"></td><td><img height="100" src="images/vss_unknown.png"></td></tr>
 <tr><td>Free VSS</td><td>Occupied VSS</td><td>Ambiguous VSS</td><td>Unknown VSS</td></tr>
-<tr><td><img height="600" src="images/vss_disconnect_timer.png"></td><td><img height="600" src="images/vss_integrity_timer.png"></td><td><img height="600" src="images/train_ma.png"></td><td><img height="600" src="images/vss_jumping.png"></td></tr>
+<tr><td><img height="100" src="images/vss_disconnect_timer.png"></td><td><img height="100" src="images/vss_integrity_timer.png"></td><td><img height="100" src="images/train_ma.png"></td><td><img height="100" src="images/vss_jumping.png"></td></tr>
 <tr><td>VSS with expired disconnected propagation timer</td><td>VSS with expired integrity loss propagation timer</td><td>MA assigned to a train</td><td>Jumping train info</td></tr>
-<tr><td><img height="600" src="images/ttd_free.png"></td><td><img height="600" src="images/ttd_occupied.png"></td><td><img height="600" src="images/ttd_shadow_a_timer.png"></td><td><img height="600" src="images/ttd_shadow_b_timer.png"></td></tr>
+<tr><td><img height="100" src="images/ttd_free.png"></td><td><img height="100" src="images/ttd_occupied.png"></td><td><img height="100" src="images/ttd_shadow_a_timer.png"></td><td><img height="100" src="images/ttd_shadow_b_timer.png"></td></tr>
 <tr><td>Free TTD</td><td>Occupied TTD</td><td>TTD with expired shadow timer A</td><td>TTD with expired shadow timer B</td></tr>
-<tr><td><img height="600" src="images/ttd_ghost_timer.png"></td><td><img height="600" src="images/ttd_vss.png"></td><td></td><td></td></tr>
+<tr><td><img height="100" src="images/ttd_ghost_timer.png"></td><td><img height="100" src="images/ttd_vss.png"></td><td></td><td></td></tr>
 <tr><td>TTD with expired ghost propagation timer</td><td>VSSs comprising a TTD</td><td></td><td></td></tr>
 </table>
 
