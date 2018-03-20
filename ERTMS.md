@@ -31,7 +31,7 @@ contributions, mainly based on the detailed HL3 principles [document](http://www
 
 ## Model for the HL3 Concept
 
-The ERTMS is ... . Its description is available in the [paper](). The file is available [here]() (theme [here]()). An Alloy version is available [here]() (theme [here]()).
+The Electrum model for the HL3 concept is present in detail in the ABZ 2018 [publication](http://haslab.github.io/Electrum/ertms.pdf). The model itself is available [here](http://haslab.github.io/Electrum/ertms.ele) (with the respective theme [here](http://haslab.github.io/Electrum/ertms.thm)). A version of the model in plain Alloy was also developed, available [here](http://haslab.github.io/Electrum/ertms.als) (with the respective theme [here](http://haslab.github.io/Electrum/ertms_als.thm)).
 
 ## Operational Scenarios
 
