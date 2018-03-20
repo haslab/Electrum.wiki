@@ -9,18 +9,19 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 ### Scenario 1 - Normal running of a single train with integrity confirmed by external device
 
 ![S1_0](images/s1_0.png)
-
 ***
-
 ![S1_1](images/s1_1.png)
-
 ***
-
 ![S1_2](images/s1_2.png)
+---
 ![S1_3](images/s1_3.png)
+___
 ![S1_4](images/s1_4.png)
+___
 ![S1_5](images/s1_5.png)
+***
 ![S1_6](images/s1_6.png)
+***
 ![S1_7](images/s1_7.png)
 
 ### Scenario 2 - Splitting of a composite train with integrity confirmed by external device
