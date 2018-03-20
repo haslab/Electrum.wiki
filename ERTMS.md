@@ -6,11 +6,49 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 
 ### Scenario 1 - Normal running of a single train with integrity confirmed by external device
 
+![S1_0](images/s1_0.png)
+![S1_1](images/s1_1.png)
+![S1_2](images/s1_2.png)
+![S1_3](images/s1_3.png)
+![S1_4](images/s1_4.png)
+![S1_5](images/s1_5.png)
+![S1_6](images/s1_6.png)
+![S1_7](images/s1_7.png)
+
 ### Scenario 2 - Splitting of a composite train with integrity confirmed by external device
+
+![S2_0](images/s2_0.png)
+![S2_1](images/s2_1.png)
+![S2_2](images/s2_2.png)
+![S2_3](images/s2_3.png)
+![S2_4](images/s2_4.png)
+![S2_5](images/s2_5.png)
+![S2_6](images/s2_6.png)
+![S2_7](images/s2_7.png)
 
 ### Scenario 3 - Shadow train
 
+![S3_0](images/s3_0.png)
+![S3_1](images/s3_1.png)
+![S3_2](images/s3_2.png)
+![S3_3](images/s3_3.png)
+![S3_4](images/s3_4.png)
+![S3_5](images/s3_5.png)
+![S3_6](images/s3_6.png)
+![S3_7](images/s3_7.png)
+![S3_8](images/s3_8.png)
+
 ### Scenario 4 - Start of Mission / End of Mission
+
+![S4_0](images/s4_0.png)
+![S4_1](images/s4_1.png)
+![S4_2](images/s4_2.png)
+![S4_3](images/s4_3.png)
+![S4_4](images/s4_4.png)
+![S4_5](images/s4_5.png)
+![S4_6](images/s4_6.png)
+![S4_7](images/s4_7.png)
+![S4_8](images/s4_8.png)
 
 ### Scenario 5 - Integrity lost
 
