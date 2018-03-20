@@ -6,8 +6,8 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 
 
 |![](images/train_disconnected) | ![](images/train_connected) | ![](images/train_front) | ![](images/train_rear) |
-|Disconnected train | Connected train not reporting | Connected train not reporting rear info | Connected train fully reporting | 
 | ----- | ----- | ----- | ----- |
+|Disconnected train | Connected train not reporting | Connected train not reporting rear info | Connected train fully reporting | 
 |![](images/train_mute) | ![](images/train_disintegrated) | ![](images/train_front_pos) | ![](images/train_rear_pos} | 
 |Train with expired mute timer | Train with expired integrity timer | Actual train front position | Actual train rear position |
 |![](images/vss_free) | ![](images/vss_occupied) | ![](images/vss_ambiguous) | ![](images/vss_unknown) |
