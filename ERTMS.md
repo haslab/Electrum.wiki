@@ -7,19 +7,15 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 
 |![](images/train_disconnected) | ![](images/train_connected) | ![](images/train_front) | ![](images/train_rear) |
 |Disconnected train | Connected train not reporting | Connected train not reporting rear info | Connected train fully reporting | 
-|-----|-----|-----|-----|
+| ----- | ----- | ----- | ----- |
 |![](images/train_mute) | ![](images/train_disintegrated) | ![](images/train_front_pos) | ![](images/train_rear_pos} | 
 |Train with expired mute timer | Train with expired integrity timer | Actual train front position | Actual train rear position |
-|-----|-----|-----|-----|
 |![](images/vss_free) | ![](images/vss_occupied) | ![](images/vss_ambiguous) | ![](images/vss_unknown) |
 |Free VSS | Occupied VSS | Ambiguous VSS | Unknown VSS | 
-|-----|-----|-----|-----|
 |![](images/vss_disconnect_timer) | ![](images/vss_integrity_timer) | ![](images/train_ma) | ![](images/vss_jumping}  | 
 |VSS with expired disconnected propagation timer | VSS with expired integrity loss propagation timer | MA assigned to a train | Jumping train info | 
-|-----|-----|-----|-----|
 |![](images/ttd_free) | ![](images/ttd_occupied) | ![](images/ttd_shadow_a_timer) | ![](images/ttd_shadow_b_timer} | 
 |Free TTD | Occupied TTD | TTD with expired shadow timer A | TTD with expired shadow timer B | 
-|-----|-----|-----|-----|
 |![](images/ttd_ghost_timer}  | ![](images/ttd_vss} |  | | 
 |TTD with expired ghost propagation timer | VSSs comprising a TTD | | | 
 
