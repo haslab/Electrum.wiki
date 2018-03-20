@@ -5,20 +5,20 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 ## Operational Scenarios
 
 
-| ----- | ----- | ----- | ----- |
-|![](images/train_disconnected.png) | ![](images/train_connected.png) | ![](images/train_front.png) | ![](images/train_rear.png) |
-|Disconnected train | Connected train not reporting | Connected train not reporting rear info | Connected train fully reporting | 
-|![](images/train_mute.png) | ![](images/train_disintegrated.png) | ![](images/train_front_pos.png) | ![](images/train_rear_pos.png) | 
-|Train with expired mute timer | Train with expired integrity timer | Actual train front position | Actual train rear position |
-|![](images/vss_free.png) | ![](images/vss_occupied.png) | ![](images/vss_ambiguous.png) | ![](images/vss_unknown.png) |
-|Free VSS | Occupied VSS | Ambiguous VSS | Unknown VSS | 
-|![](images/vss_disconnect_timer.png) | ![](images/vss_integrity_timer.png) | ![](images/train_ma.png) | ![](images/vss_jumping.png)  | 
-|VSS with expired disconnected propagation timer | VSS with expired integrity loss propagation timer | MA assigned to a train | Jumping train info | 
-|![](images/ttd_free.png) | ![](images/ttd_occupied.png) | ![](images/ttd_shadow_a_timer.png) | ![](images/ttd_shadow_b_timer.png) | 
-|Free TTD | Occupied TTD | TTD with expired shadow timer A | TTD with expired shadow timer B | 
-|![](images/ttd_ghost_timer.png) | ![](images/ttd_vss.png) |  | | 
-|TTD with expired ghost propagation timer | VSSs comprising a TTD | | | 
-
+<table>
+<tr><td>![](images/train_disconnected.png)</td><td>![](images/train_connected.png)</td><td>![](images/train_front.png)</td><td>![](images/train_rear.png)</td></tr>
+<tr><td>Disconnected train</td><td>Connected train not reporting</td><td>Connected train not reporting rear info</td><td>Connected train fully reporting</td></tr>
+<tr><td>![](images/train_mute.png)</td><td>![](images/train_disintegrated.png)</td><td>![](images/train_front_pos.png)</td><td>![](images/train_rear_pos.png)</td></tr>
+<tr><td>Train with expired mute timer</td><td>Train with expired integrity timer</td><td>Actual train front position</td><td>Actual train rear position</td></tr>
+<tr><td>![](images/vss_free.png)</td><td>![](images/vss_occupied.png)</td><td>![](images/vss_ambiguous.png)</td><td>![](images/vss_unknown.png)</td></tr>
+<tr><td>Free VSS</td><td>Occupied VSS</td><td>Ambiguous VSS</td><td>Unknown VSS</td></tr>
+<tr><td>![](images/vss_disconnect_timer.png)</td><td>![](images/vss_integrity_timer.png)</td><td>![](images/train_ma.png)</td><td>![](images/vss_jumping.png)</td></tr>
+<tr><td>VSS with expired disconnected propagation timer</td><td>VSS with expired integrity loss propagation timer</td><td>MA assigned to a train</td><td>Jumping train info</td></tr>
+<tr><td>![](images/ttd_free.png)</td><td>![](images/ttd_occupied.png)</td><td>![](images/ttd_shadow_a_timer.png)</td><td>![](images/ttd_shadow_b_timer.png)</td></tr>
+<tr><td>Free TTD</td><td>Occupied TTD</td><td>TTD with expired shadow timer A</td><td>TTD with expired shadow timer B</td></tr>
+<tr><td>![](images/ttd_ghost_timer.png)</td><td>![](images/ttd_vss.png)</td><td></td><td></td></tr>
+<tr><td>TTD with expired ghost propagation timer</td><td>VSSs comprising a TTD</td><td></td><td></td></tr>
+</table>
 ### Scenario 1 - Normal running of a single train with integrity confirmed by external device
 
 ![S1_0](images/s1_0.png)
