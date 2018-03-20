@@ -7,7 +7,9 @@ railway system. The *European Train
 Control System* (ETCS), the ERTMS control command part, defines 3 levels of
 signalling that a system can operate on, depending on on the trackside
 equipment used, how the on-board systems communicate with the trackside, and
-on which functions are processed on-board or by the trackside. In Level 3,
+on which functions are processed on-board or by the trackside. 
+
+In Level 3,
 positive train detection (PTD) information is detected and reported by the on-board system
 directly to the trackside, which, based on logical rather than physical track
 block sections, decides whether it is safe to issue movement authorities (MA),
