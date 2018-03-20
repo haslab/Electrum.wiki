@@ -1,5 +1,35 @@
 # Hybrid ERTMS/ETCS Level 3 Concept
 
+The *European Rail Traffic Management System* ([ERTMS](http://www.ertms.net/)) is a system of
+standards for management and interoperation of signalling for railways by the
+EU, that aims to replace the various national systems with a seamless European
+railway system. The *European Train
+Control System* (ETCS), the ERTMS control command part, defines 3 levels of
+signalling that a system can operate on, depending on on the trackside
+equipment used, how the on-board systems communicate with the trackside, and
+on which functions are processed on-board or by the trackside. In Level 3,
+positive train detection (PTD) information, including the train position and
+integrity information, are detected and reported by the on-board system
+directly to the trackside, which, based on logical rather than physical track
+block sections, decides whether it is safe to issue movement authorities (MA),
+reporting them back to the on-board system via radio. By removing the need for
+physical trackside detection, the implementation cost is reduced, while the
+use of virtual blocks allows for arbitrarily small sections, improving the
+performance and adaptability of the system.
+
+For the Level 3 to be feasible, PTD
+information must be reliable and the communication between the on-board and the
+trackside systems guaranteed at all times. These pre-conditions are not easily
+met, which has led to the proposal of a Hybrid Level 3 concept, that combines
+PTD information with limited trackside detection. These trackside train
+detection sections (TTD) are then broken into smaller virtual subsections (VSS).
+Each of these VSSs, besides being identified as free or occupied, may also
+become ambiguous or unknown, whenever discrepancies in the information are detected. This allows
+for trains with non-ideal equipment or with communication problems to still
+use the line, albeit below full capacity.
+
+## Model for the HL3 Concept
+
 The ERTMS is ... . Its description is available in the [paper](). The file is available [here]() (theme [here]()). An Alloy version is available [here]() (theme [here]()).
 
 ## Operational Scenarios
