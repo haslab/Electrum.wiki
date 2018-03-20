@@ -27,97 +27,164 @@ The ERTMS is ... . Its description is available in the [paper](). The file is av
 ### Scenario 2 - Splitting of a composite train with integrity confirmed by external device
 
 ![S2_0](images/s2_0.png)
+---
 ![S2_1](images/s2_1.png)
+---
 ![S2_2](images/s2_2.png)
+---
 ![S2_3](images/s2_3.png)
+---
 ![S2_4](images/s2_4.png)
+---
 ![S2_5](images/s2_5.png)
+---
 ![S2_6](images/s2_6.png)
+---
 ![S2_7](images/s2_7.png)
+
 
 ### Scenario 3 - Shadow train
 
 ![S3_0](images/s3_0.png)
+---
 ![S3_1](images/s3_1.png)
+---
 ![S3_2](images/s3_2.png)
+---
 ![S3_3](images/s3_3.png)
+---
 ![S3_4](images/s3_4.png)
+---
 ![S3_5](images/s3_5.png)
+---
 ![S3_6](images/s3_6.png)
+---
 ![S3_7](images/s3_7.png)
+---
 ![S3_8](images/s3_8.png)
 
 ### Scenario 4 - Start of Mission / End of Mission
 
 ![S4_0](images/s4_0.png)
+---
 ![S4_1](images/s4_1.png)
+---
 ![S4_2](images/s4_2.png)
+---
 ![S4_3](images/s4_3.png)
+---
 ![S4_4](images/s4_4.png)
+---
 ![S4_5](images/s4_5.png)
+---
 ![S4_6](images/s4_6.png)
+---
 ![S4_7](images/s4_7.png)
+---
 ![S4_8](images/s4_8.png)
 
 ### Scenario 5 - Integrity lost
 
 ![S5_0](images/s5_0.png)
+---
 ![S5_1](images/s5_1.png)
+---
 ![S5_2](images/s5_2.png)
+---
 ![S5_3](images/s5_3.png)
+---
 ![S5_4](images/s5_4.png)
+---
 ![S5_5](images/s5_5.png)
+---
 ![S5_6](images/s5_6.png)
+---
 ![S5_7](images/s5_7.png)
 
 ### Scenario 6 - Connection lost and reconnect within session
 
 ![S6_0](images/s6_0.png)
+---
 ![S6_1](images/s6_1.png)
+---
 ![S6_2](images/s6_2.png)
+---
 ![S6_3](images/s6_3.png)
+---
 ![S6_4](images/s6_4.png)
+---
 ![S6_5](images/s6_5.png)
+---
 ![S6_6](images/s6_6.png)
+---
 ![S6_7](images/s6_7.png)
+---
 ![S6_8](images/s6_8.png)
 
 ### Scenario 7 - Connection lost and reconnect within session with release of VSS
 
 ![S7_0](images/s7_0.png)
+---
 ![S7_1](images/s7_1.png)
+---
 ![S7_2](images/s7_2.png)
+---
 ![S7_3](images/s7_3.png)
+---
 ![S7_4](images/s7_4.png)
+---
 ![S7_5](images/s7_5.png)
+---
 ![S7_6](images/s7_6.png)
+---
 ![S7_7](images/s7_7.png)
+---
 ![S7_8](images/s7_8.png)
 
 ### Scenario 8 - Sweeping, jumping and two trains in a VSS
 
 ![S8_0](images/s8_0.png)
+---
 ![S8_1](images/s8_1.png)
+---
 ![S8_2](images/s8_2.png)
+---
 ![S8_3](images/s8_3.png)
+---
 ![S8_4](images/s8_4.png)
+---
 ![S8_5](images/s8_5.png)
+---
 ![S8_6](images/s8_6.png)
+---
 ![S8_7](images/s8_7.png)
+---
 ![S8_8](images/s8_8.png)
+---
 ![S8_9](images/s8_9.png)
+---
 ![S8_10](images/s8_10.png)
 
 ### Scenario 9 – Ghost train
 
 ![S9_0](images/s9_0.png)
+---
 ![S9_1](images/s9_1.png)
+---
 ![S9_2](images/s9_2.png)
+---
 ![S9_3](images/s9_3.png)
+---
 ![S9_4](images/s9_4.png)
+---
 ![S9_5](images/s9_5.png)
+---
 ![S9_6](images/s9_6.png)
+---
 ![S9_7](images/s9_7.png)
+---
 ![S9_8](images/s9_8.png)
+---
 ![S9_9](images/s9_9.png)
+---
 ![S9_10](images/s9_10.png)
