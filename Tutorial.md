@@ -54,31 +54,6 @@ Intuitively, you may think of this as the same as introducing a dummy singleton 
 ```alloy
 one sig Globals { var elected : set Process }
 ```
----
-**For a second reading: what is the upper bound of a toplevel variable signature?**
-
-In Electrum, as much as in Alloy, every variable signature should have an upper bound for commands to be executed. Now suppose we introduce a toplevel variable signature `A` as follows:
-```alloy
-sig B {}
-
-var sig A {}
-
-check someCommand for 3 but 4 A
-```
-Morally, this is equivalent to introducing another *static*, parent signature for `A`, say `Hull_A`, and to execute the command on this new signature, *i.e.*:
-```alloy
-sig B {}
-
-sig Hull_A {} // introduce fresh, static signature
-
-var sig A in Hull_A {} // 'A' is a subset of 'Hull_A'
-
-check someCommand for 3 but 4 Hull_A // the scope is actually on 'Hull_A' 
-```
-
-This choice ensures that, at every instant, `A` is a subset of `Hull_A` and that the atoms that may belong to `A` are fixed. 
-
----
 
 We now stipulate that processes form a ring-shaped network:
 ```alloy
