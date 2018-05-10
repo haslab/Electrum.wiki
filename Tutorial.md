@@ -138,7 +138,7 @@ Notice the scope of the command: it contains a bound on an undeclared signature 
 
 Executing the `Liveness1` command (say, with Minisat as a backend) however yields a counterexample:
 
-![`Liveness1` instance visualization](Liveness1.png)
+![`Liveness1` instance visualization](https://raw.githubusercontent.com/wiki/haslab/Electrum/Liveness1.png)
 
 The Electrum Visualizer is an extended version of the Alloy one. As you can see in the picture (red rectangle), some specific information and exploration means were added:
 - In the rightmost part, you can explore the instance trace being visualized. Here, the trace is in its initial state (`Time0`) and the next state is this very instant (this is what `>0` tells you).
