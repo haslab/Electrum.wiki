@@ -77,7 +77,7 @@ fact defineElected {
 ```
 This fact introduces three new Electrum constructs:
 
-* `always` is the connective from Linear Temporal Logic (LTL): it means that tthe constraint that follows is true is any future instant, including the instant where this connective is evaluated.
+* `always` is the connective from Linear Temporal Logic (LTL): it means that the constraint that follows is true is any future instant, including the instant where this connective is evaluated.
 * `after` is also an LTL connective. It says that the following constraint is true in the next instant. (Usually, this connective is called "next" in LTL, but `next` is already used in the `util/ordering` Alloy module, that we kept in Electrum, so we chose to call this operator `after` to avoid name clashes.)
 * finally, the prime symbol (following `elected`) is a facility to talk about the value of `elected` at the next instant (so `after` applies to *constraints* while the prime symbol applies to *expressions*). 
 
