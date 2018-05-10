@@ -28,7 +28,7 @@ The aim of this protocol is to elect a leader in a ring-shaped network, in a dec
 
 ## State modelling
 
-In Electrum modelling terms, the above is summed up by introducing a `process` signature, with three fields:
+In Electrum modelling terms, the above is summed up by introducing a `Process` signature, with three fields:
 
 * its identifier `id` of a totally-ordered type `Id` (this is not strictly necessary but it makes the exposition a bit easier to follow);
 * a "pointer" `succ` to its successor process;
