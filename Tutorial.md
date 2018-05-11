@@ -13,15 +13,14 @@ In a nutshell, Electrum is an extension of Alloy with:
 1. *Primed* expressions that represent the value of the said expressions in the next instant (so the prime sign is, contrary to Alloy, not a valid character for identifiers);
 1. Bounded and unbounded model-checking procedures to analyze the resulting specifications.
 
-<div style="border=1px;">
+### Transitioning from Alloy
+
 If you are used to modelling Alloy specifications using the "local state idiom", then the shift is quite easy:
 
-1. Relations that were indexed by `Time` will usually be just tagged `var`;
+1. Most of the relations that were indexed by `Time` will usually be just tagged `var`;
 1. You need not join variable expressions with an expression denoting an instant;
 1. You must replace quantifications over time by the corresponding, classic LTL operators (e.g. `always`, `eventually`...);
-1. Specifications are interpreted over **infinite** sequences of states, hence there is no hypothetical last state of a trace to consider (but it also means that if your specification models a system that may terminate, you must still ensure traces are infinite, otherwise your specification may be inconsistent: we shall see later how to achieve this).
-
-</div>
+1. Specifications are interpreted over **infinite** sequences of states, hence there is no hypothetical last state of a trace to consider (but it also means that if your specification models a system that terminates, you must still ensure traces are infinite, otherwise your specification would be inconsistent: this can for instance be done by changing the specification so that your system loops endlessly in the last state, typically doing nothing).
 
 ## Modelling example: leader election
 
@@ -71,10 +70,7 @@ Intuitively, you may think of this as the same as introducing a dummy singleton 
 one sig Globals { var elected : set Process }
 ```
 
-
-<div style="border=1px;">
-Variable signatures can contain fields (which is not needed here), but only *variable* ones as a static relation between variable sets wouldn't make much sense.
-</div>
+> Variable signatures can contain fields (which is not needed here), but only *variable* ones as a static relation between variable sets wouldn't make much sense.
 
 Now, how shall the `elected` signature take its values?
 
@@ -95,11 +91,9 @@ This fact introduces three new Electrum constructs:
 * finally, the prime symbol (following `elected`) is a facility to talk about the value of `elected` at the next instant (so `after` applies to *constraints* while the prime symbol applies to *expressions*).
 
 
-<div style="border=1px;">
-**Past operators**
+#### Past operators
 
  We could also have used past operators here to make the specification a bit easier to read (with `previous` to consider the preceding instant), but there is -at the time of writing- a bug with past operators, so better avoid using them for the time being.
- </div>
 
 ### Events
 
@@ -129,7 +123,6 @@ fact traces {
 pred doNothing [p: Process] { p.toSend' = p.toSend }
 ```
 
-
 ### Checking safety
 
 _Safety_ properties assert that "nothing bad happens", which means here that there will always be at most one elected process and it will always be the same:
@@ -146,6 +139,8 @@ As explained in the introduction, Electrum specifications range over _infinite_ 
 * followed by a (non-empty) suffix in which the last state loops back to the first state of the suffix (this is the aforementioned periodicity).
 
 Notice the scope of the command: it contains a bound on an undeclared signature `Time`. `Time` is actually a reserved keyword in Electrum and this scope actually states that __bounded analysis__ (as in Alloy) should be performed on infinite traces made of at most 20 different states.
+
+As in Alloy, the scope on `Time` can be declared __exact__ using the `exactly` keyword.
 
 ### Checking liveness
 
@@ -182,13 +177,11 @@ Now that we feel our specification is correct, we can check our properties _with
 
 Notice that this form of _unbounded_ analysis may be very long (or even unfeasible in practice), depending on the complexity of your specification. Hence it is probably better to rely on it once you think your specification is correct.
 
-<div style="border=1px;">
-As of this writing, the nuXmv tool is sometimes buggy and may fail unexpectedly for some specifications. On the other hand, it is usually far more efficient than NuSMV.
-</div>
+> As of this writing, the nuXmv tool is sometimes buggy and may fail unexpectedly for some specifications. On the other hand, it is usually far more efficient than NuSMV.
 
----
+## Complete model
 
-Here is the full model for completeness:
+Here is the full model, for completeness:
 
 ```alloy
 open util/ordering[Id]
