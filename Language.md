@@ -1,3 +1,5 @@
+## Concrete syntax
+
 _spec_ ::= **`module`** _qualName_ [ `[` ( _name_`,` )+ `]` ] _import_* _paragraph_*
 
 _import_ ::= **`open`** _qualName_ [ `[` ( _qualName_`,` )+ `]` ] [ **`as`** _name_ ]
