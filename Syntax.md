@@ -36,22 +36,22 @@ binOp ::= || ?|? or ?|? && ?|? and ?|? <=> ?|? iff ?|? => ?|? implies ?|? & ?|? 
 
 arrowOp ::= ?[? mult ?|? set ?]? -> ?[? mult ?|? set ?]?
 
-compareOp ::= in ?|? = 
+compareOp ::= `in` | `=` 
 
-letDecl ::= name = expr
+letDecl ::= name `=` expr
 
-block ::= { expr\* }
+block ::= `{` expr* `}`
 
-blockOrBar ::= block ?|? | expr
+blockOrBar ::= block | `|` expr
 
-quant ::= all ?|? no ?|? mult
+quant ::= `all` | `no` | mult
 
-checkCmd ::= check qualName ?[? scope ?]?
+checkCmd ::= `check` qualName [ scope ]
 
-scope ::= for number ?[? but typeScope,\+ ?]? ?|? for typeScope,\+
+scope ::= `for` number [ `but` typeScope,+ ] | `for` typeScope,+
 
-typeScope ::= ?[? exactly ?]? typeNumber ?(? qualName ?|? Time ?)? 
+typeScope ::= [ `exactly` ] typeNumber ( qualName | `Time` ) 
 
-typeNumber ::= number ?|? number..number
+typeNumber ::= number | number`..`number
 
-qualName ::= ?[? this/ ?]? ?(? name/ ?)?\* name
+qualName ::= [ `this/` ] ( name`/` )* name
