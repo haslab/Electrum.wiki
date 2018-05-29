@@ -29,9 +29,9 @@ _expr_ ::= _const_ | _qualName_ | `@`_name_ | **`this`** | _unOp_ _expr_ | _expr
 _const_ ::= **`none`** | **`univ`** | **`iden`**
 
 _unOp_ ::= `!` | **`not`** | **`no`** | _mult_ | **`set`** | `~` | `*` | `^` 
-   | **`eventually**` | **`always`** | **`after`** | **`once`** | **`historically`** | **`previous`**
+   | **`eventually`** | **`always`** | **`after`** | **`once`** | **`historically`** | **`previous`**
 
-_binOp_ ::= `||` | **`or`** | `&&` | **`and`** | `<=>` |** `iff`** | `=>` | **`implies`** | `&` | `+` | `-` | `++` | `<:` | `:>` | `.` | **`until`** | **`release`** | **`since`** | **`trigger`**
+_binOp_ ::= `||` | **`or`** | `&&` | **`and`** | `<=>` | **`iff`** | `=>` | **`implies`** | `&` | `+` | `-` | `++` | `<:` | `:>` | `.` | **`until`** | **`release`** | **`since`** | **`trigger`**
 
 _arrowOp_ ::= [ _mult_ | **`set`** ] `->` [ _mult_ | **`set`** ]
 
@@ -53,4 +53,4 @@ _typeScope_ ::= [ **`exactly`** ] _typeNumber_ ( _qualName_ | **`Time`** )
 
 _typeNumber_ ::= _number_ | _number_`..`_number_
 
-_qualName_ ::= [ `**this**/` ] ( _name_`/` )* _name_
+_qualName_ ::= [ `**this`**`/` ] ( _name_`/` )* _name_
