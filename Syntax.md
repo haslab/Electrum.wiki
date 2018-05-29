@@ -2,7 +2,7 @@ _spec_ ::= **`module`** _qualName_ [ `[` _name_,+ `]` ] _import_* _paragraph_*
 
 _import_ ::= **`open`** _qualName_ [ `[` _qualName_,+ `]` ] [ **`as`** _name_ ]
 
-_paragraph_ ::= _sigDecl_ | _factDecl_ | _funDecl_ | _predDecl_ | _assertDecl_ | _checkCmd_
+_paragraph_ ::= _sigDecl_ | _factDecl_ | _funDecl_ | _predDecl_ | _assertDecl_ | _cmd_
 
 _sigDecl_ ::= [ **`var`** ] [ **`abstract`** ] [ _mult_ ] **`sig`** _name_,+ [ _sigExt_ ] `{` _varDecl_,* `}` [ _block_ ]
 
@@ -45,7 +45,7 @@ _blockOrBar_ ::= _block_ | `|` _expr_
 
 _quant_ ::= **`all`** | **`no`** | _mult_
 
-_checkCmd_ ::= **`check`** _qualName_ [ _scope_ ]
+_cmd_ ::= [ **`check`** | **`run`** ] [ name ] (_qualName_ | block) [ _scope_ ]
 
 _scope_ ::= **`for`** _number_ [ **`but`** _typeScope_,+ ] | **`for`** _typeScope_,+
 
