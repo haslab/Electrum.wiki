@@ -10,31 +10,31 @@ sigExt ::= `extends` qualName | `in` qualName [ `+` qualName ]*
 
 mult ::= `lone` | `some` | `one`
 
-decl ::= ?[? disj ?]? name,\+ : ?[? disj ?]? expr
+decl ::= [ `disj` ] name,+ `:` [ `disj` ] expr
 
-varDecl ::= ?[? var ?]? decl
+varDecl ::= [ `var` ] decl
 
-factDecl ::= fact ?[? name ?]? block
+factDecl ::= `fact` [ name ] block
 
-assertDecl ::= assert ?[? name ?]? block
+assertDecl ::= `assert` [ name ] block
 
-funDecl ::= fun name ?[? [ decl,\* ] ?]? : expr { expr }
+funDecl ::= `fun` name [ `[` decl,* `]` ] `:` expr `{` expr `}`
 
-predDecl ::= pred name ?[? [ decl,\* ] ?]? block
+predDecl ::= `pred` name [ `[` decl,* `]` ] block
 
-expr ::= const ?|? qualName ?|? @name ?|? this ?|? unOp expr ?|? expr binOp expr ?|? expr arrowOp expr 
-   ?|? expr [ expr,\* ] ?|? expr ?[? ! ?|? not ?]? compareOp expr ?|? expr ?(? => ?|? implies ?)? expr else expr 
-   ?|? quant decl,\+ blockOrBar ?|? ( expr ) ?|? block ?|? { decl,\+ blockOrBar } ?|? expr'
+expr ::= const | qualName | `@`name | `this` | unOp expr | expr binOp expr | expr arrowOp expr 
+   | expr `[` expr,* `]` | expr [ `!` | `not` ] compareOp expr | expr ( `=>` | `implies` ) expr `else` expr 
+   | quant decl,+ blockOrBar | `(` expr `)` | block | `{` decl,+ blockOrBar `}` | expr`'`
 
-const ::= none ?|? univ ?|? iden
+const ::= `none` | `univ` | `iden`
 
-unOp ::= ! ?|? not ?|? no ?|? mult ?|? set ?|? ~ ?|? * ?|? ^ 
-   ?|? eventually ?|? always ?|? after ?|? once ?|? historically ?|? previous
+unOp ::= `!` | `not` | `no` | mult | `set` | `~` | `*` | `^` 
+   | `eventually` | `always` | `after` | `once` | `historically` | `previous`
 
-binOp ::= || ?|? or ?|? && ?|? and ?|? <=> ?|? iff ?|? => ?|? implies ?|? & ?|? + ?|? - ?|? ++ ?|? <: ?|? :> ?|? . 
-   ?|? until ?|? release ?|? since ?|? trigger
+binOp ::= `||` | `or` | `&&` | `and` | `<=>` | `iff` | `=>` | `implies` | `&` | `+` | `-` | `++` | `<:` | `:>` | `.` 
+`   | `until` | `release` | since` | `trigger`
 
-arrowOp ::= ?[? mult ?|? set ?]? -> ?[? mult ?|? set ?]?
+arrowOp ::= [ mult | `set` ] `->` [ mult | `set` ]
 
 compareOp ::= `in` | `=` 
 
