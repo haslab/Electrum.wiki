@@ -45,12 +45,14 @@ _blockOrBar_ ::= _block_ | `|` _expr_
 
 _quant_ ::= **`all`** | **`no`** | _mult_
 
-_cmd_ ::= [ **`check`** | **`run`** ] [ name ] (_qualName_ | block) [ _scope_ ]
+_cmd_ ::= [ **`check`** | **`run`** ] [ _name_ ] ( _qualName_ | _block_ ) [ _scope_ ] [ _expected_ ]
 
 _scope_ ::= **`for`** _number_ [ **`but`** _typeScope_,+ ] | **`for`** _typeScope_,+
 
 _typeScope_ ::= [ **`exactly`** ] _typeNumber_ ( _qualName_ | **`Time`** ) 
 
 _typeNumber_ ::= _number_ | _number_`..`_number_
+
+_expected_ ::= **`expect`** _number_
 
 _qualName_ ::= [ **`this`**`/` ] ( _name_`/` )* _name_
