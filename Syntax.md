@@ -2,15 +2,15 @@ _spec_ ::= `module` _qualName_ [ `[` _name_,+ `]` ] _import_* _paragraph_*
 
 _import_ ::= `open` _qualName_ [ `[` _qualName_,+ `]` ] [ `as` _name_ ]
 
-paragraph ::= sigDecl | factDecl | funDecl | predDecl | assertDecl | checkCmd
+_paragraph_ ::= _sigDecl_ | _factDecl_ | _funDecl_ | _predDecl_ | _assertDecl_ | _checkCmd_
 
-sigDecl ::= [ `var` ] [ `abstract` ] [ mult ] `sig` name,+ [ sigExt ] `{` varDecl,* `}` [ block ]
+_sigDecl_ ::= [ `var` ] [ `abstract` ] [ _mult_ ] `sig` _name_,+ [ _sigExt_ ] `{` _varDecl_,* `}` [ _block_ ]
 
-sigExt ::= `extends` qualName | `in` qualName [ `+` qualName ]*
+_sigExt_ ::= `extends` _qualName_ | `in` _qualName_ [ `+` _qualName_ ]*
 
-mult ::= `lone` | `some` | `one`
+_mult_ ::= `lone` | `some` | `one`
 
-decl ::= [ `disj` ] name,+ `:` [ `disj` ] expr
+_decl_ ::= [ `disj` ] _name_,+ `:` [ `disj` ] _expr_
 
 _varDecl_ ::= [ `var` ] _decl_
 
@@ -22,9 +22,9 @@ _funDecl_ ::= `fun` _name_ [ `[` _decl_,* `]` ] `:` _expr_ `{` _expr_ `}`
 
 _predDecl_ ::= `pred` _name_ [ `[` _decl_,* `]` ] _block_
 
-_expr_ ::= const | qualName | `@`name | `this` | unOp expr | expr binOp expr | expr arrowOp expr 
-   | expr `[` expr,* `]` | expr [ `!` | `not` ] compareOp expr | expr ( `=>` | `implies` ) expr `else` expr 
-   | quant decl,+ blockOrBar | `(` expr `)` | block | `{` decl,+ blockOrBar `}` | expr`'`
+_expr_ ::= _const_ | _qualName_ | `@`_name_ | `this` | _unOp_ _expr_ | _expr_ _binOp_ _expr_ | _expr_ _arrowOp_ _expr_ 
+   | _expr_ `[` _expr_,* `]` | _expr_ [ `!` | `not` ] _compareOp_ _expr_ | _expr_ ( `=>` | `implies` ) _expr_ `else` _expr_ 
+   | _quant_ _decl_,+ _blockOrBar_ | `(` _expr_ `)` | _block_ | `{` _decl_,+ _blockOrBar_ `}` | _expr_`'`
 
 _const_ ::= `none` | `univ` | `iden`
 
