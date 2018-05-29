@@ -53,4 +53,4 @@ _typeScope_ ::= [ **`exactly`** ] _typeNumber_ ( _qualName_ | **`Time`** )
 
 _typeNumber_ ::= _number_ | _number_`..`_number_
 
-_qualName_ ::= [ `**this`**`/` ] ( _name_`/` )* _name_
+_qualName_ ::= [ **`this`**`/` ] ( _name_`/` )* _name_
