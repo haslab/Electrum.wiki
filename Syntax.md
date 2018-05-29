@@ -28,7 +28,7 @@ _expr_ ::= _const_ | _qualName_ | `@`_name_ | `this` | _unOp_ _expr_ | _expr_ _b
 
 _const_ ::= `none` | `univ` | `iden`
 
-_unOp_ ::= `!` | `not` | `no` | mult | `set` | `~` | `*` | `^` 
+_unOp_ ::= `!` | `not` | `no` | _mult_ | `set` | `~` | `*` | `^` 
    | `eventually` | `always` | `after` | `once` | `historically` | `previous`
 
 _binOp_ ::= `||` | `or` | `&&` | `and` | `<=>` | `iff` | `=>` | `implies` | `&` | `+` | `-` | `++` | `<:` | `:>` | `.` 
@@ -36,22 +36,22 @@ _binOp_ ::= `||` | `or` | `&&` | `and` | `<=>` | `iff` | `=>` | `implies` | `&` 
 
 _arrowOp_ ::= [ _mult_ | `set` ] `->` [ _mult_ | `set` ]
 
-compareOp ::= `in` | `=` 
+_compareOp_ ::= `in` | `=` 
 
-letDecl ::= name `=` expr
+_letDecl_ ::= _name_ `=` _expr_
 
-block ::= `{` expr* `}`
+_block_ ::= `{` _expr_* `}`
 
-blockOrBar ::= block | `|` expr
+_blockOrBar_ ::= _block_ | `|` _expr_
 
-quant ::= `all` | `no` | mult
+_quant_ ::= `all` | `no` | _mult_
 
-checkCmd ::= `check` qualName [ scope ]
+_checkCmd_ ::= `check` _qualName_ [ _scope_ ]
 
-scope ::= `for` number [ `but` typeScope,+ ] | `for` typeScope,+
+_scope_ ::= `for` _number_ [ `but` _typeScope_,+ ] | `for` _typeScope_,+
 
-typeScope ::= [ `exactly` ] typeNumber ( qualName | `Time` ) 
+_typeScope_ ::= [ `exactly` ] _typeNumber_ ( _qualName_ | `Time` ) 
 
-typeNumber ::= number | number`..`number
+_typeNumber_ ::= _number_ | _number_`..`_number_
 
-qualName ::= [ `this/` ] ( name`/` )* name
+_qualName_ ::= [ `this/` ] ( _name_`/` )* _name_
