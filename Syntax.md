@@ -1,6 +1,6 @@
-spec ::= `module` qualName [ `[` name,+ `]` ] import* paragraph*
+_spec_ ::= `module` _qualName_ [ `[` _name_,+ `]` ] _import_* _paragraph_*
 
-import ::= `open` qualName [ `[` qualName,+ `]` ] [ `as` name ]
+_import_ ::= `open` _qualName_ [ `[` _qualName_,+ `]` ] [ `as` _name_ ]
 
 paragraph ::= sigDecl | factDecl | funDecl | predDecl | assertDecl | checkCmd
 
@@ -12,29 +12,29 @@ mult ::= `lone` | `some` | `one`
 
 decl ::= [ `disj` ] name,+ `:` [ `disj` ] expr
 
-varDecl ::= [ `var` ] decl
+_varDecl_ ::= [ `var` ] _decl_
 
-factDecl ::= `fact` [ name ] block
+_factDecl_ ::= `fact` [ _name_ ] _block_
 
-assertDecl ::= `assert` [ name ] block
+_assertDecl_ ::= `assert` [ _name_ ] _block_
 
-funDecl ::= `fun` name [ `[` decl,* `]` ] `:` expr `{` expr `}`
+_funDecl_ ::= `fun` _name_ [ `[` _decl_,* `]` ] `:` _expr_ `{` _expr_ `}`
 
-predDecl ::= `pred` name [ `[` decl,* `]` ] block
+_predDecl_ ::= `pred` _name_ [ `[` _decl_,* `]` ] _block_
 
-expr ::= const | qualName | `@`name | `this` | unOp expr | expr binOp expr | expr arrowOp expr 
+_expr_ ::= const | qualName | `@`name | `this` | unOp expr | expr binOp expr | expr arrowOp expr 
    | expr `[` expr,* `]` | expr [ `!` | `not` ] compareOp expr | expr ( `=>` | `implies` ) expr `else` expr 
    | quant decl,+ blockOrBar | `(` expr `)` | block | `{` decl,+ blockOrBar `}` | expr`'`
 
-const ::= `none` | `univ` | `iden`
+_const_ ::= `none` | `univ` | `iden`
 
-unOp ::= `!` | `not` | `no` | mult | `set` | `~` | `*` | `^` 
+_unOp_ ::= `!` | `not` | `no` | mult | `set` | `~` | `*` | `^` 
    | `eventually` | `always` | `after` | `once` | `historically` | `previous`
 
-binOp ::= `||` | `or` | `&&` | `and` | `<=>` | `iff` | `=>` | `implies` | `&` | `+` | `-` | `++` | `<:` | `:>` | `.` 
-`   | `until` | `release` | since` | `trigger`
+_binOp_ ::= `||` | `or` | `&&` | `and` | `<=>` | `iff` | `=>` | `implies` | `&` | `+` | `-` | `++` | `<:` | `:>` | `.` 
+`   | `until` | `release` | `since` | `trigger`
 
-arrowOp ::= [ mult | `set` ] `->` [ mult | `set` ]
+_arrowOp_ ::= [ _mult_ | `set` ] `->` [ _mult_ | `set` ]
 
 compareOp ::= `in` | `=` 
 
