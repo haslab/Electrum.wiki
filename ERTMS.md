@@ -236,3 +236,5 @@ The Electrum model for the HL3 concept is present in detail in the ABZ 2018 [pub
 ![S9_9](images/s9_9.png)
 ---
 ![S9_10](images/s9_10.png)
+---
+![S9_11](images/s9_11.png)
