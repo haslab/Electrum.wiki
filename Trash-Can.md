@@ -50,6 +50,7 @@ Solve the exercises below, relying only on the temporal operators `always`, `aft
   * the set of files only changes when empty is performed
   * 􏰊if files are never deleted the trash can never be emptied
   * restoring a file immediately after deleting undos the operation
-* assume the existence of a special kind of files that are Protected
+* assume the existence of a special kind of files that are _protected_
   * adapt the model so that this kind of files is supported
   * adapt the operations accordingly
+  * specify and verify that protected files never disappear
