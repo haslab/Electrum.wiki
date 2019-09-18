@@ -1,5 +1,6 @@
 The goal of this challenge is to design a simple file _trash can_, such that a _deleted_ file can still be _restored_ if the trash is not _emptied_.
 
+Consider the following partial model of this design:
 
 ```alloy
 // delete a file
