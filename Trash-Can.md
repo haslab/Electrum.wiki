@@ -44,7 +44,7 @@ assert deleteAll {
 ```
 
 Solve the exercises below, relying only on the temporal operators `always`, `after` and primes `'`:
-* finish the model of, by defining predicates `restore` and `empty`
+* finish the model by defining the predicates `restore` and `empty`
 * using the simulator, show that the same file can be perpetually deleted
 * specify and verify the following properties:
   * the set of files never increases
