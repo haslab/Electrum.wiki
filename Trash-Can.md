@@ -45,14 +45,14 @@ assert deleteAll {
 
 Solve the exercises below, relying only on the temporal operators `always`, `after` and primes `'`:
 1. finish the model by defining the predicates `restore` and `empty`
-1. using the simulator, show that the same file can be perpetually deleted
-1. specify and verify the following properties:
-  1. the set of files never increases
-  1. the set of files only changes when empty is performed
-  1. 􏰊if files are never deleted the trash can never be emptied
-  1. restoring a file immediately after deleting it undos the operation
-1. assume the existence of a special kind of files that are _protected_
-  1. adapt the model so that this kind of files is supported
-  1. adapt the operations accordingly
-  1. use the simulator to show that if all files are protected, no deletions may occur
-  1. specify and verify that, if there are protected files, some file will always exist
+2. using the simulator, show that the same file can be perpetually deleted
+3. specify and verify the following properties:
+   1. the set of files never increases
+   2. the set of files only changes when empty is performed
+   3. 􏰊if files are never deleted the trash can never be emptied
+   4. restoring a file immediately after deleting it undos the operation
+4. assume the existence of a special kind of files that are _protected_
+   1. adapt the model so that this kind of files is supported
+   2. adapt the operations accordingly
+   3. use the simulator to show that if all files are protected, no deletions may occur
+   4. specify and verify that, if there are protected files, some file will always exist
