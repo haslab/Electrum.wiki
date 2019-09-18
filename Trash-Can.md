@@ -1,6 +1,6 @@
 The goal of this challenge is to design a simple file _trash can_, such that a _deleted_ file can still be _restored_ if the trash is not _emptied_.
 
-Consider the following partial model of this design in Electrum, and solve the exercises below, relying only on the temporal operators `always`, `after` and primes `'`:
+Consider the following partial model of this design in Electrum:
 
 ```alloy
 // delete a file
@@ -43,4 +43,7 @@ assert deleteAll {
 }
 ```
 
+Solve the exercises below, relying only on the temporal operators `always`, `after` and primes `'`:
 * finish the model of, by defining predicates `restore` and `empty`
+* specify and verify the following properties:
+  * the set of files never increases
