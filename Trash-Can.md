@@ -54,4 +54,5 @@ Solve the exercises below, relying only on the temporal operators `always`, `aft
 * assume the existence of a special kind of files that are _protected_
   * adapt the model so that this kind of files is supported
   * adapt the operations accordingly
-  * specify and verify that protected files never disappear
+  * use the simulator to show that if all files are protected, no deletions may occur
+  * specify and verify that, if there are protected files, some file will always exist
