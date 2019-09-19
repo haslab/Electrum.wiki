@@ -3,6 +3,9 @@ The goal of this challenge is to design a simple file _trash can_, such that a _
 Consider the following partial model of this design in Electrum:
 
 ```alloy
+var sig File {}
+var sig Trash in File {}
+
 // delete a file
 pred delete[f : File] { 
   f not in Trash
@@ -49,7 +52,7 @@ Solve the exercises below, relying only on first-order logic, set operators, and
 3. specify and verify the following properties:
    1. the set of files never increases
    2. the set of files only changes when empty is performed
-   3. 􏰊if files are never deleted the trash can never be emptied
+   3. if files are never deleted the trash can never be emptied
    4. restoring a file immediately after deleting it undos the operation
 4. assume the existence of a special kind of files that are _protected_
    1. adapt the model so that this kind of files is supported
