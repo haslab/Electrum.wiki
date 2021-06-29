@@ -1,6 +1,6 @@
 ## Introduction
 
-**This brief tutorial to Electrum is aimed at users already fluent in Alloy.**
+**This brief tutorial to Electrum is aimed at users already fluent in Alloy and covers Electrum v2.1+.**
 
 We also suppose that Electrum Analyzer is already installed.
 
@@ -10,7 +10,7 @@ In a nutshell, Electrum is an extension of Alloy with:
 
 1. A keyword ("`var`") to declare some fields and signature as *variable* (*i.e.* their valuation may vary along time);
 1. Connectives from [Linear Temporal Logic](https://en.wikipedia.org/wiki/Linear_temporal_logic) with Past (PLTL) to express properties of traces;
-1. *Primed* expressions that represent the value of the said expressions in the next instant (so the prime sign is, contrary to Alloy, not a valid character for identifiers);
+1. *Primed* expressions that represent the value of the said expressions in the next instant (so **the prime sign is, contrary to Alloy v4/v5, not a valid character for identifiers**);
 1. Bounded and unbounded model-checking procedures to analyze the resulting specifications.
 
 ### Transitioning from Alloy
@@ -90,11 +90,6 @@ This fact introduces three new Electrum constructs:
 * `after` is also an LTL connective. It says that the following constraint is true in the next instant. (Usually, this connective is called "next" in LTL, but `next` is already used in the `util/ordering` Alloy module, that we kept in Electrum, so we chose to call this operator `after` to avoid name clashes.)
 * finally, the prime symbol (following `elected`) is a facility to talk about the value of `elected` at the next instant (so `after` applies to *constraints* while the prime symbol applies to *expressions*).
 
-
-#### Past operators
-
- We could also have used past operators here to make the specification a bit easier to read (with `previous` to consider the preceding instant), but there is -at the time of writing- a bug with past operators, so better avoid using them for the time being.
-
 ### Events
 
 Essentially, there is one kind of event that may happen in the ring, namely _communication_ between two successive processes: a process sends an identifier from its pool to its successor. If this identifier is greater than some identifiers already present in the receiver's pool, then those are deleted from the said pool as they are necessarily superseded by the greatest one (notice the absence of frame conditions concerning other processes, as these may also communicate in parallel).
@@ -130,7 +125,7 @@ _Safety_ properties assert that "nothing bad happens", which means here that the
 ```alloy
 assert Safety {
   always all x : elected | always all y : elected | x = y }
-check Safety for 3 but 20 Time
+check Safety for 3 but 20 steps
 ```
 
 As explained in the introduction, Electrum specifications range over _infinite_ traces, _i.e._ infinite sequences of states, where every trace is only made of a finite number of states (as the state space if finite). These infinite traces have a specific shape, related to the finiteness of the state space: they are periodic. Meaning a trace is always of the following form: 
@@ -138,9 +133,9 @@ As explained in the introduction, Electrum specifications range over _infinite_ 
 * a (possibly-empty) prefix (often corresponding to an initialisation of the modelled system)
 * followed by a (non-empty) suffix in which the last state loops back to the first state of the suffix (this is the aforementioned periodicity).
 
-Notice the scope of the command: it contains a bound on an undeclared signature `Time`. `Time` is actually a reserved keyword in Electrum and this scope actually states that __bounded analysis__ (as in Alloy) should be performed on infinite traces made of at most 20 different states.
+Notice the scope of the command: it contains a bound on `steps`. `steps` is actually a reserved keyword in Electrum and this scope actually states that __bounded analysis__ (as in Alloy) should be performed on infinite traces made of at most 20 different transitions. If you don't specify anything, the default bound for `steps` is 10.
 
-As in Alloy, the scope on `Time` can be declared __exact__ using the `exactly` keyword.
+As in Alloy, the scope on `steps` can be declared __exact__ using the `exactly` keyword.
 
 ### Checking liveness
 
@@ -148,7 +143,7 @@ _Liveness_ properties state that "something good will happen", which means here 
 
 ```alloy
 assert Liveness1 { some Process => eventually some elected }
-check Liveness1 for 3 but 20 Time
+check Liveness1 for 3 but 20 steps
 ```
 
 Executing the `Liveness1` command yields a counterexample, however. The Electrum Visualizer is an extended version of the Alloy one. As you can see in the picture (red rectangle), some specific information and exploration means were added:
@@ -168,12 +163,16 @@ pred progress {
 
 assert Liveness2 { (some Process && progress) => eventually some elected }
 
-check Liveness2 for 3 but 20 Time
+check Liveness2 for 3 but 20 steps
 ```
 
 ### _Proving_ safety & liveness
 
-Now that we feel our specification is correct, we can check our properties _without taking the `Time` scope into account_. In the _Options > SAT Solver_ menu, check either `Electrod/NuSMV` or `Electrod/nuXmv`. (In that case, the Electrod backend should be installed, as well as the NuSMV or nuXmv engine(s) (see the Installation instructions to do so).) Then, executing the commands will overlook the specified `Time` scope and check the assertions over all possible traces of the specification. On the other hand, the scope on the other signatures (the _first-order domain_) remains bounded as in plain Alloy.
+Now that we feel our specification is correct, we can check our properties _without bounding `steps`_. In the _Options > SAT Solver_ menu, check either `Electrod/NuSMV` or `Electrod/nuXmv`. (In that case, the Electrod backend should be installed, as well as the NuSMV or nuXmv engine(s) (see the Installation instructions to do so).) Then, change the scope for `steps` to `1..` (which means "unbounded"): 
+
+```
+check Safety for 3 but 1.. steps
+```
 
 Notice that this form of _unbounded_ analysis may be very long (or even unfeasible in practice), depending on the complexity of your specification. Hence it is probably better to rely on it once you think your specification is correct.
 
@@ -222,17 +221,19 @@ run consistent for 3
 
 assert Liveness1 { some Process => eventually some elected }
 
-check Liveness1 for 3 but 20 Time 
+check Liveness1 for 3 but 20 steps 
 
 pred progress {
   always (some Process.toSend => after { some p: Process | not doNothing [p]}) }
 
 assert Liveness2 { (some Process && progress) => eventually some elected }
 
-check Liveness2 for 3 but 20 Time 
+check Liveness2 for 3 but 20 steps 
 
 assert Safety {
   always all x : elected | always all y : elected | x = y }
 
-check Safety for 3 but 20 Time
+check Safety for 3 but 20 steps
+
+check Safety for 3 but 1.. steps
 ```
