@@ -146,10 +146,10 @@ assert Liveness1 { some Process => eventually some elected }
 check Liveness1 for 3 but 20 steps
 ```
 
-Executing the `Liveness1` command yields a counterexample, however. The Electrum Visualizer is an extended version of the Alloy one. As you can see in the picture (red rectangle), some specific information and exploration means were added:
+Executing the `Liveness1` command yields a counterexample, however. The Electrum Visualizer is an extended version of the Alloy one. As you can see in the picture, some specific information and exploration means were added:
 
-* In the rightmost part, you can explore the instance trace being visualized. Here, the trace is in its initial state (`Time0`) and the next state is this very instant (this is what `>0` tells you).
-* Furthermore, the leftmost message tells you that the suffix starts in this very state and loops back to itself.
+* The split view presents two consecutive states. The states currently shown have a *white background* in the trace depiction just above. Here, we learn that the trace consists of a single state (of index `0`) that repeats forever (this is why the white part of the trace depiction contains twic e the same state `0`). Furthermore, a looping edge from the last state to itself tells you that which part of the trace repeats itself indefinitely. Here the trace is just the made of the state `0` forever.
+* Just above(`New ...` buttons), you can explore the instance trace being visualized. We will not address this more advanced topic in this tutorial.
 
 ![`Liveness1` instance visualization](images/liveness1.png)
 
