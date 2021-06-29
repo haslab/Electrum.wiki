@@ -151,7 +151,7 @@ Executing the `Liveness1` command yields a counterexample, however. The Electrum
 * In the rightmost part, you can explore the instance trace being visualized. Here, the trace is in its initial state (`Time0`) and the next state is this very instant (this is what `>0` tells you).
 * Furthermore, the leftmost message tells you that the suffix starts in this very state and loops back to itself.
 
-![`Liveness1` instance visualization](https://raw.githubusercontent.com/wiki/haslab/Electrum/liveness1.png)
+![`Liveness1` instance visualization](images/liveness1.png)
 
 All in all, this counterexample is an infinite trace made of a single state. As in Alloy, you may iterate over counterexamples, in which case you may end up guessing that the problem is that nothing prevents the processes from doing nothing endlessly. This is a classical problem with liveness properties.
 
